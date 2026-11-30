@@ -50,6 +50,14 @@ export default defineConfig({
         ]
       },
       {
+        text: 'VitePress',
+        link: '/posts/vitepressnewenv',
+        collapsed: true,
+        items: [
+          { text: 'VitePress维护', link: '/posts/vitepressnewenv' }
+        ]
+      },
+      {
         text: '建站',
         link: '/posts/mkcert',
         collapsed: true,
