@@ -97,6 +97,7 @@ export default defineConfig({
         items: [
           { text: 'Git相关命令', link: '/posts/aboutgitcmd' },
           { text: 'Git仓库初始化', link: '/posts/gitreadme' },
+          { text: 'Git回滚', link: '/posts/gitreset' },
           { text: 'GitHub和Gitee多账户', link: '/posts/githubandgitee' },
           { text: 'Ubuntu配置GitHub', link: '/posts/githubonubuntu' }
         ]
