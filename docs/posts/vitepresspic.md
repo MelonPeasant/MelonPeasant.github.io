@@ -35,4 +35,6 @@ docs/
 > 如果想图片居中  
 ```
 ![图片描述](/images/test.png){style="margin:0 auto;display:block"}
-```
+```  
+## 示例  
+![图片示例](/images/notevitepress.png){style="margin:0 auto;display:block"}
