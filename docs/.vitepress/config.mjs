@@ -43,6 +43,7 @@ export default defineConfig({
         collapsed: true,
         items: [
           { text: 'Debian/Ubuntu安装Zerotier', link: '/posts/zerotier' },
+          { text: '公共DNS', link: '/posts/dnsserve' },
           { text: 'Frp服务端+客户端搭建', link: '/posts/frpsetup' },
           { text: '搭建HY2服务器', link: '/posts/hysteria2' },
           { text: '搭建V2Ray服务器（ws+tls+web）', link: '/posts/v2raywstlsweb' },
