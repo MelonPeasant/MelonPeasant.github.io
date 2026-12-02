@@ -54,7 +54,8 @@ export default defineConfig({
         link: '/posts/vitepressnewenv',
         collapsed: true,
         items: [
-          { text: 'VitePress维护', link: '/posts/vitepressnewenv' }
+          { text: 'VitePress维护', link: '/posts/vitepressnewenv' },
+          { text: 'VitePress添加图片', link: '/posts/vitepresspic' }
         ]
       },
       {
