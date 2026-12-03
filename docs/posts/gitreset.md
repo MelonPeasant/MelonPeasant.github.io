@@ -82,7 +82,7 @@ git reset --hard HEAD
 ```
 $ git reset --hard HEAD~3  # 回退上上上一个版本  
 $ git reset –hard bae128  # 回退到某个版本回退点之前的所有信息。 
-$ git reset --hard origin/master    # 将本地的状态回退到和远程的一样 
+$ git reset --hard origin/main    # 将本地的状态回退到和远程的一样 
 ```
 注意：谨慎使用 –-hard 参数，它会删除回退点之前的所有信息。  
    
@@ -100,6 +100,6 @@ $ git reset --hard origin/master    # 将本地的状态回退到和远程的一
 - HEAD^3 上上上一个版本
 以此类推...  
 ### 总结：  
-- --soft：只把 HEAD 移到目标提交，暂存区和工作区原封不动  
-- --mixed：移 HEAD，同时用目标提交的内容重置暂存区，工作区不动，[默认]  
-- --hard：三者一起重置，工作区里未提交的改动直接消失。  
+- --soft：  只把 HEAD 移到目标提交，暂存区和工作区原封不动  
+- --mixed： [默认]移 HEAD，同时用目标提交的内容重置暂存区，工作区不动，  
+- --hard：  三者一起重置，工作区里未提交的改动直接消失。  
