@@ -53,7 +53,8 @@ git reset 命令语法格式如下：
 ```
 git reset [--soft | --mixed | --hard] [HEAD]
 ```
-- --mixed 为默认，可以不用带该参数，用于重置暂存区的文件与上一次的提交(commit)保持一致，工作区文件内容保持不变。 
+### --mixed  
+默认，可以不用带该参数，用于重置暂存区的文件与上一次的提交(commit)保持一致，工作区文件内容保持不变。 
 ```
 git reset [HEAD] 
 ```
@@ -63,7 +64,8 @@ $ git reset HEAD^            # 回退所有内容到上一个版本
 $ git reset HEAD^ hello.php  # 回退 hello.php 文件的版本到上一个版本  
 $ git reset 052e           # 回退到指定版本
 ```
-- --soft 参数用于回退到某个版本：
+### --soft  
+参数用于回退到某个版本：
 ```
 git reset --soft HEAD
 ```
@@ -71,7 +73,8 @@ git reset --soft HEAD
 ```
 $ git reset --soft HEAD~3   # 回退上上上一个版本 
 ```
-- --hard 参数撤销工作区中所有未提交的修改内容，将暂存区与工作区都回到上一次版本，并删除之前的所有信息提交：  
+### --hard  
+参数撤销工作区中所有未提交的修改内容，将暂存区与工作区都回到上一次版本，并删除之前的所有信息提交：  
 ```
 git reset --hard HEAD
 ```
@@ -98,5 +101,5 @@ $ git reset --hard origin/master    # 将本地的状态回退到和远程的一
 以此类推...  
 ### 总结：  
 - --soft：只把 HEAD 移到目标提交，暂存区和工作区原封不动  
-- --mixed：移 HEAD，同时用目标提交的内容重置暂存区，工作区不动，[[默认]]  
+- --mixed：移 HEAD，同时用目标提交的内容重置暂存区，工作区不动，[默认]  
 - --hard：三者一起重置，工作区里未提交的改动直接消失。  
