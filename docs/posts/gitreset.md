@@ -47,3 +47,56 @@ git push
 - 若已推送到远程，强制推送（git push -f）可能覆盖他人提交，需确保团队成员知情。
 - 不确定时，优先使用 git revert 保留完整历史，更安全。  
 
+## Git Reset命令详解
+> git reset 命令用于回退版本，可以指定退回某一次提交的版本。
+git reset 命令语法格式如下：  
+```
+git reset [--soft | --mixed | --hard] [HEAD]
+```
+- --mixed 为默认，可以不用带该参数，用于重置暂存区的文件与上一次的提交(commit)保持一致，工作区文件内容保持不变。 
+```
+git reset [HEAD] 
+```
+实例：  
+```
+$ git reset HEAD^            # 回退所有内容到上一个版本  
+$ git reset HEAD^ hello.php  # 回退 hello.php 文件的版本到上一个版本  
+$ git reset 052e           # 回退到指定版本
+```
+- --soft 参数用于回退到某个版本：
+```
+git reset --soft HEAD
+```
+实例：
+```
+$ git reset --soft HEAD~3   # 回退上上上一个版本 
+```
+- --hard 参数撤销工作区中所有未提交的修改内容，将暂存区与工作区都回到上一次版本，并删除之前的所有信息提交：  
+```
+git reset --hard HEAD
+```
+实例：  
+```
+$ git reset --hard HEAD~3  # 回退上上上一个版本  
+$ git reset –hard bae128  # 回退到某个版本回退点之前的所有信息。 
+$ git reset --hard origin/master    # 将本地的状态回退到和远程的一样 
+```
+注意：谨慎使用 –-hard 参数，它会删除回退点之前的所有信息。  
+   
+**HEAD 说明**：
+- HEAD 表示当前版本
+- HEAD^ 上一个版本
+- HEAD^^ 上上一个版本
+- HEAD^^^ 上上上一个版本
+以此类推...  
+  
+可以使用 ～数字表示  
+- HEAD~0 表示当前版本
+- HEAD~1 上一个版本
+- HEAD^2 上上一个版本
+- HEAD^3 上上上一个版本
+以此类推...  
+### 总结：  
+- --soft：只把 HEAD 移到目标提交，暂存区和工作区原封不动  
+- --mixed：移 HEAD，同时用目标提交的内容重置暂存区，工作区不动，[[默认]]  
+- --hard：三者一起重置，工作区里未提交的改动直接消失。  
